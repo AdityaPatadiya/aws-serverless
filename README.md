@@ -16,7 +16,7 @@ I have a NodeJS Cloud Native API which I have used to deploy in this architectur
 
 The aim of this project is to deploy API to AWS Public cloud using only serverless components.
 
-### API code is available [here](https://github.com/AdityaPatadiya/aws-serverless/serverless-api).
+### API code is available [here](https://github.com/AdityaPatadiya/aws-serverless/tree/main/serverless-api).
 
 Following are the serverless services used in this project:
 
